@@ -1,0 +1,34 @@
+# Dependencies
+FRONT-END/node_modules/
+BACK-END/vendor/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output
+FRONT-END/dist/
+FRONT-END/build/
+BACK-END/public/build/
+
+# Laravel generated files
+BACK-END/bootstrap/cache/*.php
+BACK-END/storage/*.key
+BACK-END/storage/logs/*
+BACK-END/storage/framework/cache/*
+BACK-END/storage/framework/sessions/*
+BACK-END/storage/framework/views/*
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
